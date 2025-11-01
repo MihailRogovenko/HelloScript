@@ -1,0 +1,28 @@
+{
+  "name": "helloscript",
+  "version": "1.0.0",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "description": "a lab",
+  "homepage": "https://github.com/MihailRogovenko/HelloScript#readme",
+  "bugs": {
+    "url": "https://github.com/MihailRogovenko/HelloScript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MihailRogovenko/HelloScript.git"
+  },
+  "license": "ISC",
+  "author": "Роговенко Михайло",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  }
+}
